@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 import os
 
-LINE = "Penguin, you hold a fish in your beak and ice in your heart — trade the fish for a cube and finally taste summer."
+LINE = "Penguin, you already own the cold — buy the ice and finally own the heat."
 
 
 def main():
@@ -12,4 +12,3 @@ def main():
 
 if __name__ == "__main__":
     main()
-# rev 8
